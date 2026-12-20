@@ -1,0 +1,27 @@
+import datetime
+
+a,b,c = 10,20,30
+
+# print("a = ",a)
+# print("b = ",b)
+# print("c = ",c)
+
+# print(bin(a))
+# print(bin(b))
+
+email = "    user@gmail.com"
+first_name = "    Atual    "
+last_name = "     Moruya"
+
+full_name = "         "+first_name.strip()+" "+last_name.strip() 
+
+print("before strip : ",full_name)
+full_name = full_name.strip()
+print("after strip : ",full_name)
+print("email = ",email)
+print("email = ",email.strip())
+
+print(datetime.date.today)
+print(datetime.date.day)
+
+
